@@ -167,3 +167,8 @@ dotnet build src/ReSharperMcp/ReSharperMcp.csproj -c Release
 - 使用 ReSharper PSI（Program Structure Interface，程序结构接口）API 进行代码分析
 - Rider 插件由两部分组成：最小化的 JVM JAR（插件描述符）和 .NET 后端 DLL
 - 以 `net472` 为目标框架（ReSharper 宿主进程要求）
+
+## 许可证
+
+Joshua Light 的上游代码和文档采用 [MIT 许可证](LICENSE)。
+[MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE-MITNC) 仅适用于 Horizon.T 在 [PR #1](https://github.com/hzthzt/resharper-mcp/pull/1) 中的原创贡献，包括 Codex 技能、配套测试和文档中的新增内容。

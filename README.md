@@ -166,3 +166,8 @@ dotnet build src/ReSharperMcp/ReSharperMcp.csproj -c Release
 - Uses ReSharper's PSI (Program Structure Interface) APIs for code analysis
 - Two-part Rider plugin: minimal JVM JAR (plugin descriptor) + .NET backend DLL
 - Targets `net472` (required by the ReSharper host process)
+
+## Licensing
+
+Joshua Light’s upstream code and documentation are covered by the [MIT License](LICENSE).
+The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE-MITNC) applies only to Horizon.T’s original contributions in [PR #1](https://github.com/hzthzt/resharper-mcp/pull/1), including the Codex skill, its tests, and additions to the documentation.
